@@ -24,8 +24,6 @@ I build software that has to work on real hardware: a camera that reads a chess 
 
 Leading an 8-student team on a campus food-delivery robot. I own perception (LiDAR + camera, SLAM) and wrote a spec checker that generates the CAD layout and caught undersized drive motors. Code is not public yet.
 
-Perception for PipeCleaner, a drain-pipe inspection robot for LaPorte County: a YOLO model that flags cracks and faults. Just started.
-
 Undergraduate Lab Assistant at PNW's NEXIS Lab.
 
 ## Stack
